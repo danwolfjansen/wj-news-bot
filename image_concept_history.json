@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-09-03",
-    "concepts": [
-      "An ML engineer seated at a workstation, side profile, reviewing multi-line forecast visualizations on a monitor angled away from camera, cool office light from the left.",
-      "A finance controls specialist in close-up from behind, hands holding a printed validation checklist, tablet propped beside it showing divergence metrics, soft morning light across the desk surface.",
-      "A lone figure standing before a large wall-mounted S/4HANA forecast dashboard (text unreadable), one hand raised toward the screen mid-review, afternoon light casting their shadow across the wall."
-    ]
-  },
-  {
     "date": "2026-09-10",
     "concepts": [
       "A SAP dashboard terminal in an empty finance office at dusk, screen angled away, displaying sustainability metric tiles\u2014no people, window light grazing the desk edge.",
@@ -77,6 +69,14 @@
       "Wide shot of a SaaS finance floor at golden hour, desks scattered across a large open space with floor-to-ceiling windows, multiple figures at workstations in soft focus, one figure standing near a glass-walled office in the middle distance.",
       "A finance operations center viewed from the entrance, wall-mounted display panels showing real-time metrics (unreadable) across the far wall, a dozen seated figures in profile at individual stations, cool overhead lighting flooding the depth of the room.",
       "Corner conference room seen from the hallway threshold, three figures seated at a long table with laptops open, a standing figure gesturing toward a wall-mounted screen, morning light diffusing through frosted glass partition, the wider office floor visible and blurred in deep background."
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "concepts": [
+      "A multi-monitor workstation with S/4HANA interface visible on one screen and architectural diagrams on another, desks empty around it, morning light casting sharp shadows across the desk surface.",
+      "Inside a secure server room, a single cabinet being prepared for migration with cables partially disconnected and documentation pinned to the frame beside it, cool overhead lighting, no personnel present.",
+      "A large implementation war room table scattered with printed data-structure schemas and architecture blueprints, three empty ergonomic chairs, floor-to-ceiling windows showing overcast afternoon light on the papers."
     ]
   }
 ]
