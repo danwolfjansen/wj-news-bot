@@ -1,0 +1,8 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "deploy": {
+    "startCommand": "python main.py",
+    "cronSchedule": "0 8,10 * * 4",
+    "restartPolicyType": "NEVER"
+  }
+}
