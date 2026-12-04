@@ -135,6 +135,27 @@ expect(worst_days <= total * 0.02,
        f"despite 30% of runs dropped and 1-12h delays")
 
 print()
+
+print("\n== Manual / dispatched runs ==")
+os.environ["GITHUB_EVENT_NAME"] = "workflow_dispatch"
+rg._save_state({})
+at(uk(2026, 12, 4, 9, 45))   # Friday, in the window but not Thursday
+ok, why = rg.should_deliver("linkedin", days=rg.THURSDAY)
+expect(ok, f"dispatched linkedin run delivers on a Friday ({why})")
+at(uk(2026, 12, 4, 15, 0))   # Friday afternoon, outside the window
+expect(rg.should_deliver("linkedin", days=rg.THURSDAY)[0],
+       "dispatched run delivers outside the window")
+rg.mark_delivered("linkedin")
+ok, why = rg.should_deliver("linkedin", days=rg.THURSDAY)
+expect(not ok and "already delivered" in why,
+       f"second dispatch the same day stands down ({why})")
+os.environ["GITHUB_EVENT_NAME"] = "schedule"
+rg._save_state({})
+at(uk(2026, 12, 4, 9, 45))
+expect(not rg.should_deliver("linkedin", days=rg.THURSDAY)[0],
+       "scheduled run still stands down on a Friday")
+os.environ.pop("GITHUB_EVENT_NAME", None)
+
 if failures:
     print(f"{len(failures)} FAILURE(S)")
     raise SystemExit(1)
