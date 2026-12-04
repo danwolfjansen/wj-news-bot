@@ -65,6 +65,13 @@ def _in_actions() -> bool:
     return os.getenv("GITHUB_ACTIONS", "").lower() == "true"
 
 
+def _manual_run() -> bool:
+    """True for a workflow_dispatch run: the Run workflow button, or the
+    Power Automate flow that dispatches the LinkedIn bot on Thursday mornings
+    because GitHub's own scheduler drops most of its runs."""
+    return os.getenv("GITHUB_EVENT_NAME", "") == "workflow_dispatch"
+
+
 def _gh() -> tuple:
     return (os.getenv("GITHUB_TOKEN", ""),
             os.getenv("GITHUB_REPOSITORY", "danwolfjansen/wj-news-bot"))
@@ -148,9 +155,14 @@ def _parse(ts: str):
 def should_deliver(bot: str, days=WEEKDAYS, fallback_delivered_today=None) -> tuple:
     """(ok, reason). Call first thing in a run; on ok=False, exit at once."""
     now = _uk_now()
-    if now.weekday() not in days:
+    manual = _manual_run()
+    # A dispatched run was asked for on purpose, so the day and window checks
+    # (which exist to pick one run out of the hourly schedule) do not apply.
+    # The once-a-day check below still does, so a double click or a backup
+    # dispatch cannot send a second post.
+    if not manual and now.weekday() not in days:
         return False, f"{now:%A} is not a delivery day"
-    if not (WINDOW_START <= now.hour < WINDOW_END):
+    if not manual and not (WINDOW_START <= now.hour < WINDOW_END):
         return False, (f"{now:%H:%M} UK is outside the {WINDOW_START:02d}:00-"
                        f"{WINDOW_END:02d}:00 delivery window")
     last = _parse(_load_state().get(bot, ""))
@@ -163,6 +175,8 @@ def should_deliver(bot: str, days=WEEKDAYS, fallback_delivered_today=None) -> tu
                                "records; the ledger missed it)")
         except Exception as e:
             log.warning(f"Run guard: fallback check failed ({e})")
+    if manual:
+        return True, f"{now:%A %H:%M} UK, dispatched run (day and window checks skipped)"
     return True, f"{now:%A %H:%M} UK, first run in the delivery window"
 
 
