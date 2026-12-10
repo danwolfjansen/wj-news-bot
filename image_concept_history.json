@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-09-10",
-    "concepts": [
-      "A SAP dashboard terminal in an empty finance office at dusk, screen angled away, displaying sustainability metric tiles\u2014no people, window light grazing the desk edge.",
-      "A networked data storage cabinet in a climate-controlled room, indicator lights blinking across its face, cables routed into junction boxes above, cool ambient overhead lighting, no figures present.",
-      "An integration workstation desk from above\u2014dual monitors dark, a tablet propped against one screen, printed ESG compliance checklist beside a keyboard, morning light across the surface, room empty."
-    ]
-  },
-  {
     "date": "2026-09-17",
     "concepts": [
       "Modern HR office building entrance at dusk, glass doors reflecting evening light, a figure in silhouette entering alone, briefcase in hand.",
@@ -77,6 +69,14 @@
       "A multi-monitor workstation with S/4HANA interface visible on one screen and architectural diagrams on another, desks empty around it, morning light casting sharp shadows across the desk surface.",
       "Inside a secure server room, a single cabinet being prepared for migration with cables partially disconnected and documentation pinned to the frame beside it, cool overhead lighting, no personnel present.",
       "A large implementation war room table scattered with printed data-structure schemas and architecture blueprints, three empty ergonomic chairs, floor-to-ceiling windows showing overcast afternoon light on the papers."
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "concepts": [
+      "SAP campus building fa\u00e7ade shot from street level at golden hour, glass and steel exterior reflecting late-day light, interior finance floor softly visible through expansive windows, no figures.",
+      "Service entrance to a finance operations building seen from the external loading area, afternoon sidelight casting shadows across the pavement and entrance vestibule, glass doors revealing a modern interior corridor.",
+      "Modern office building wing entrance photographed from the exterior plaza at dusk, cool architectural lighting on the fa\u00e7ade, interior workstations faintly silhouetted in the lit windows above, suggesting operational activity within."
     ]
   }
 ]
