@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-09-17",
-    "concepts": [
-      "Modern HR office building entrance at dusk, glass doors reflecting evening light, a figure in silhouette entering alone, briefcase in hand.",
-      "Interview room seen through a glass partition from the hallway outside, one figure seated across from two others at a table, soft afternoon light through the window behind them.",
-      "Payroll department desk by a window, an HR specialist from behind reviewing printed reports and a tablet side-by-side, morning light casting shadows across the workspace."
-    ]
-  },
-  {
     "date": "2026-09-24",
     "concepts": [
       "An SAP infrastructure specialist leans toward a dual-monitor workstation, reviewing a system topology diagram on the left screen (unreadable detail), right shoulder visible, cool overhead office light casting their shadow on the desk.",
@@ -77,6 +69,14 @@
       "SAP campus building fa\u00e7ade shot from street level at golden hour, glass and steel exterior reflecting late-day light, interior finance floor softly visible through expansive windows, no figures.",
       "Service entrance to a finance operations building seen from the external loading area, afternoon sidelight casting shadows across the pavement and entrance vestibule, glass doors revealing a modern interior corridor.",
       "Modern office building wing entrance photographed from the exterior plaza at dusk, cool architectural lighting on the fa\u00e7ade, interior workstations faintly silhouetted in the lit windows above, suggesting operational activity within."
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "concepts": [
+      "An accounting specialist over-the-shoulder at a dual-monitor desk reviewing compliance frameworks, cool morning light on the right monitor, left screen angled away from view.",
+      "A finance team member in profile holding a tablet beside their workstation, multiple colleagues blurred at adjacent desks behind them, soft afternoon window light across the shoulder.",
+      "An AI governance role holder over-the-shoulder at a standing desk, reviewing unreadable audit documentation on screen, modern open-plan accounting floor receding softly in background."
     ]
   }
 ]
