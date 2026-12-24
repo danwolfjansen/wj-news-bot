@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-09-24",
-    "concepts": [
-      "An SAP infrastructure specialist leans toward a dual-monitor workstation, reviewing a system topology diagram on the left screen (unreadable detail), right shoulder visible, cool overhead office light casting their shadow on the desk.",
-      "A security operations analyst stands at a standing desk reviewing a component inventory on a tablet held at chest height, their torso and raised arm visible from behind, late afternoon window light from the left side of frame.",
-      "A patch manager seated at a control console, head tilted toward a wall-mounted vulnerability dashboard (no readable text), left shoulder and back of neck in focus, their hand resting on the desk edge, fluorescent and natural light mixing across the workspace."
-    ]
-  },
-  {
     "date": "2026-10-01",
     "concepts": [
       "Hands scrolling through an agent action log on a monitor, shallow focus on fingertips and trackpad, blurred governance interface behind.",
@@ -77,6 +69,14 @@
       "An accounting specialist over-the-shoulder at a dual-monitor desk reviewing compliance frameworks, cool morning light on the right monitor, left screen angled away from view.",
       "A finance team member in profile holding a tablet beside their workstation, multiple colleagues blurred at adjacent desks behind them, soft afternoon window light across the shoulder.",
       "An AI governance role holder over-the-shoulder at a standing desk, reviewing unreadable audit documentation on screen, modern open-plan accounting floor receding softly in background."
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "concepts": [
+      "Planning analyst's hands poised over keyboard at dual-monitor desk, one screen showing demand scenarios blurred in background, shallow focus on fingertips and keys, soft sidelight from office window.",
+      "Close-up of a tablet held at chest height displaying a forecast model, shallow depth of field, modern office floor softly visible behind the device, afternoon light catching the screen edge.",
+      "Tight shot of a supply chain coordinator's hands holding a handheld scanner at a goods-receiving station, shallow focus on the scanner display, warehouse shelving and pallets diffused in the background."
     ]
   }
 ]
