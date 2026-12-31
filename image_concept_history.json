@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-10-01",
-    "concepts": [
-      "Hands scrolling through an agent action log on a monitor, shallow focus on fingertips and trackpad, blurred governance interface behind.",
-      "A compliance officer's hands holding a printed agent transcript beside a glowing screen, morning light raking across the paper and desk edge, room soft out of focus.",
-      "Fingers paused over a keyboard beside a tablet displaying an agent decision tree, shallow depth of field isolating the hands and device, office blur in background."
-    ]
-  },
-  {
     "date": "2026-10-15",
     "concepts": [
       "An embedded AI specialist seated at a laptop in a customer's open-plan office, screen angled away, reviewing implementation code beside printed deployment notes, afternoon window light from behind.",
@@ -77,6 +69,14 @@
       "Planning analyst's hands poised over keyboard at dual-monitor desk, one screen showing demand scenarios blurred in background, shallow focus on fingertips and keys, soft sidelight from office window.",
       "Close-up of a tablet held at chest height displaying a forecast model, shallow depth of field, modern office floor softly visible behind the device, afternoon light catching the screen edge.",
       "Tight shot of a supply chain coordinator's hands holding a handheld scanner at a goods-receiving station, shallow focus on the scanner display, warehouse shelving and pallets diffused in the background."
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "concepts": [
+      "Wide shot of a modern tech office floor at afternoon light, multiple workstations visible across the space, one data architect at a desk studying sovereign cloud documentation on screen, colleagues distributed throughout the room.",
+      "A large open office with floor-to-ceiling windows showing DACH industrial cityscape, data architects scattered at individual desks reviewing architecture schematics, soft golden hour light across the entire workspace.",
+      "Interview room with three figures seated\u2014two on one side, one candidate opposite\u2014across a desk with a wall-mounted screen behind showing unreadable compliance framework, wide framing showing the full meeting space and office beyond through glass partition."
     ]
   }
 ]
